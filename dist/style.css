@@ -48,6 +48,7 @@ h1,h2,h3,p{margin:0}
 .event-details{margin:clamp(9px,2svh,16px) auto 0;color:#634019;font:400 clamp(.78rem,3.5cqw,.975rem)/1.45 var(--serif);letter-spacing:.085em}
 .wedding-hashtag{margin:8px auto 0;color:#69421d;font:600 .8rem/1.2 var(--sans);letter-spacing:.11em}
 .date-sprig{display:block;width:auto;height:clamp(48px,11svh,87px);margin:18px auto 0;animation:monogram-in 1.3s 1.05s both}
+.mark-scene:focus,.scene h1:focus,.scene h2:focus{outline:none}
 button:focus-visible,a:focus-visible{outline:3px solid #6c421d;outline-offset:4px}
 .envelope{z-index:3;background:#a47a46 url(envelope.webp) center/100% 100%;transition:background-color .3s;transform-style:preserve-3d}
 .flap{position:absolute;inset:0;background:url(envelope.webp) center/100% 100%;transform-origin:var(--origin);clip-path:var(--shape);transition:transform 1.75s cubic-bezier(.72,.01,.24,.99),filter 1.35s;backface-visibility:hidden;will-change:transform;filter:brightness(1)}
