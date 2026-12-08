@@ -1,0 +1,77 @@
+@font-face{font-family:Wedding;src:url(roman.otf) format("opentype");font-display:swap}
+:root{--ink:#4c2f16;--deep:#36210f;--accent:#815328;--gold:#b58141;--serif:Wedding,Georgia,serif;--sans:system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#25180e;color:var(--ink);font-family:var(--sans)}
+button,a{-webkit-tap-highlight-color:transparent}
+main{display:grid;place-items:center;min-height:100dvh;background:radial-gradient(ellipse at 50% 15%,#5b432c,#2a1b10 60%,#1e130b)}
+.invitation{container-type:inline-size;position:relative;isolation:isolate;overflow:hidden;width:100%;height:100dvh;background:#ead3ac;box-shadow:0 28px 95px #08050399;perspective:1050px}
+.stage,.envelope{position:absolute;inset:0}
+.stage{background:#f2dfbb url(paper.webp) center/100% 100%;display:grid;overflow-y:auto;text-align:center;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+.stage::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,#fcf0db30 10%,transparent 66%,#3d230b2b 100%)}
+.scene{position:relative;grid-area:1/1;align-self:center;width:100%;padding:clamp(12px,3svh,24px) max(18px,env(safe-area-inset-right),env(safe-area-inset-left));animation:scene-in .95s ease both}
+@keyframes scene-in{from{opacity:0;transform:translateY(13px) scale(.986);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.initials{display:block;width:auto;height:clamp(112px,46svh,354px);max-width:85%;object-fit:contain;margin:0 auto;opacity:0}
+.reveal-mark .initials{animation:monogram-in 1.65s .1s cubic-bezier(.33,.11,.24,1) both}
+@keyframes monogram-in{0%{opacity:0;clip-path:inset(0 30% 100% 0)}24%{opacity:1}100%{opacity:1;clip-path:inset(0)}}
+@keyframes draw-initial{0%{opacity:0;clip-path:inset(-.25em 100% -.27em 0)}35%{opacity:1}100%{opacity:1;clip-path:inset(-.25em -.25em -.27em -.25em)}}
+.stamp-date{display:block;color:#624019;font:400 clamp(1.75rem,7.25vw,2.5rem)/1.1 var(--serif);letter-spacing:.23em;text-indent:.23em;font-variant-numeric:lining-nums}
+.stamp-date{margin-top:20px;opacity:0}
+.reveal-mark .stamp-date{animation:scene-in .85s 1.55s both}
+.rings{display:block;width:clamp(104px,31%,145px);height:auto;margin:0 auto 17px;animation:draw-initial 1.15s .05s both;filter:drop-shadow(0 4px 5px #60350d39)}
+.invited,.marriage-copy{color:#634019;font:400 clamp(.89rem,3.7vw,1.11rem)/1.1 var(--serif);letter-spacing:.13em;text-transform:uppercase}
+.name-scene>.invited{animation:scene-in .85s .8s both}
+.name-scene>.rule{animation:draw-initial .95s 1.15s both}
+.invitation-names{display:block;width:min(100%,310px,44svh);height:auto;margin:auto;animation:monogram-in 1.7s 1.5s cubic-bezier(.33,.11,.24,1) both}
+.marriage-copy{margin-top:13px;animation:scene-in .85s 3.32s both}
+.rule{animation:draw-initial .95s 1.15s both}
+.name-scene h1 b,.name-scene h1 span{display:block;font-weight:400;animation:draw-initial 1.05s 1.5s both}
+.name-scene h1 span{animation-delay:2.16s}
+.name-scene h1 b:last-child{animation-delay:2.58s}
+.name-scene>.cities{animation-delay:3.32s}
+.rule{width:min(66%,210px);margin:17px auto;display:flex;align-items:center;justify-content:center;gap:8px}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#aa794439,#9b6939)}
+.rule::after{transform:scaleX(-1)}
+.rule i{width:6px;height:6px;border:1px solid #8c5c2e;transform:rotate(45deg)}
+h1,h2,h3,p{margin:0}
+.date-title{display:block;width:min(82%,286px,42svh);height:auto;margin:clamp(11px,2.5svh,22px) auto clamp(13px,3.45svh,29px);animation:monogram-in 1.35s .16s both}
+.date-divider{display:flex;align-items:center;gap:8px;width:min(65%,222px);margin:0 auto;color:#8b5c30}
+.date-divider::before,.date-divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#96652b25,#976333)}
+.date-divider::after{transform:scaleX(-1)}
+.date-divider i{position:relative;width:5px;height:5px;border:1px solid currentColor;transform:rotate(45deg)}
+.date-divider i::before,.date-divider i::after{content:"";position:absolute;width:5px;height:5px;border:1px solid currentColor;border-radius:50% 50% 0 50%;top:2px;left:-6px}
+.date-divider i::after{top:-6px;left:2px;transform:rotate(180deg)}
+.final-date{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(7px,2.1cqw,15px);margin:6px auto;color:#69421d;font:400 clamp(.83rem,3.6cqw,1.15rem)/1.1 var(--serif);letter-spacing:.085em;text-transform:uppercase;white-space:nowrap}
+.final-date strong{font:400 clamp(2.8rem,11cqw,4.1rem)/1 var(--serif);letter-spacing:-.055em}
+.final-date span:first-child{text-align:right}
+.final-date span:last-child{text-align:left;letter-spacing:.16em}
+.event-details{margin:clamp(9px,2svh,16px) auto 0;color:#634019;font:400 clamp(.78rem,3.5cqw,.975rem)/1.45 var(--serif);letter-spacing:.085em}
+.wedding-hashtag{margin:8px auto 0;color:#69421d;font:600 .8rem/1.2 var(--sans);letter-spacing:.11em}
+.date-sprig{display:block;width:auto;height:clamp(48px,11svh,87px);margin:18px auto 0;animation:monogram-in 1.3s 1.05s both}
+button:focus-visible,a:focus-visible{outline:3px solid #6c421d;outline-offset:4px}
+.envelope{z-index:3;background:#a47a46 url(envelope.webp) center/100% 100%;transition:background-color .3s;transform-style:preserve-3d}
+.flap{position:absolute;inset:0;background:url(envelope.webp) center/100% 100%;transform-origin:var(--origin);clip-path:var(--shape);transition:transform 1.75s cubic-bezier(.72,.01,.24,.99),filter 1.35s;backface-visibility:hidden;will-change:transform;filter:brightness(1)}
+.top{--shape:polygon(0 0,100% 0,100% 14.15%,50% 48.45%,0 14.15%);--origin:center top}
+.bottom{--shape:polygon(0 84.55%,50% 48.20%,100% 84.55%,100% 100%,0 100%);--origin:center bottom}
+.left{--shape:polygon(0 13.95%,50.1% 48.35%,0 84.65%);--origin:left center}
+.right{--shape:polygon(100% 13.95%,100% 84.65%,49.9% 48.35%);--origin:right center}
+.envelope-names{position:absolute;inset:18% 10% auto;text-align:center;color:#65421f;font:400 clamp(1.05rem,5.1cqw,1.52rem)/1.15 var(--serif);letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px #fff5e1}
+.envelope-names span{color:#8e6538;font-style:italic}
+.envelope-hashtag{position:absolute;inset:auto 10% max(14%,calc(env(safe-area-inset-bottom) + 16px));text-align:center;color:#65421f;font:600 clamp(.74rem,3.5cqw,.92rem)/1.2 var(--sans);letter-spacing:.13em;text-shadow:0 1px #fff5e1}
+.seal{position:absolute;left:50%;top:48.35%;z-index:4;width:clamp(106px,29%,133px);aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;border-radius:50%;background:none;cursor:pointer;transition:transform 1.18s cubic-bezier(.46,.04,.38,1),opacity .57s .38s;filter:drop-shadow(0 8px 9px #41230070)}
+.seal .wax{width:100%;height:100%;display:block}
+.seal::after{content:"";position:absolute;inset:15%;border-radius:50%;pointer-events:none;background:linear-gradient(115deg,transparent 34%,#fff0c97a 50%,transparent 65%) 125% 0/280% 100%;opacity:0;animation:seal-glint 1.65s 1.1s ease-out both}
+@keyframes seal-glint{0%{opacity:0;background-position:125% 0}22%,65%{opacity:.65}100%{opacity:0;background-position:-25% 0}}
+.seal:enabled:hover .wax,.seal:enabled:focus-visible .wax{filter:brightness(1.07)}
+.seal-mark{position:absolute;width:41%;left:29.5%;top:27%;mix-blend-mode:multiply}
+.open .envelope{background:transparent;pointer-events:none}
+.open .seal{opacity:0;transform:translate(-50%,-305%) scale(.84) rotate(-16deg)}
+.open .flap{filter:brightness(.65);transition-delay:.18s}
+.open .top{transform:translateY(-42%) rotateX(74deg)}
+.open .bottom{transform:translateY(42%) rotateX(-73deg)}
+.open .left{transform:translateX(-45%) rotateY(-72deg)}
+.open .right{transform:translateX(45%) rotateY(72deg)}
+@media(min-width:601px){.invitation{width:min(100%,460px,max(280px,56.25dvh));height:min(850px,100dvh)}}
+@media(max-height:640px){.rule{margin:12px auto}.date-sprig{margin-top:12px}}
+@media(max-height:440px){.rings{width:70px;margin-bottom:8px}.rule{margin:8px auto}.marriage-copy,.stamp-date{margin-top:8px}.date-title{margin:8px auto 11px}.event-details{margin-top:7px}.date-sprig{height:29px;margin-top:6px}.wedding-hashtag{margin-top:4px}.final-date strong{font-size:2.35rem}.seal{width:88px}.envelope-names{inset-block-start:12%;font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important}}
