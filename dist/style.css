@@ -41,10 +41,8 @@ h1,h2,h3,p{margin:0}
 .date-divider i{position:relative;width:5px;height:5px;border:1px solid currentColor;transform:rotate(45deg)}
 .date-divider i::before,.date-divider i::after{content:"";position:absolute;width:5px;height:5px;border:1px solid currentColor;border-radius:50% 50% 0 50%;top:2px;left:-6px}
 .date-divider i::after{top:-6px;left:2px;transform:rotate(180deg)}
-.final-date{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(7px,2.1cqw,15px);margin:6px auto;color:#69421d;font:400 clamp(.83rem,3.6cqw,1.15rem)/1.1 var(--serif);letter-spacing:.085em;text-transform:uppercase;white-space:nowrap}
-.final-date strong{font:400 clamp(2.8rem,11cqw,4.1rem)/1 var(--serif);letter-spacing:-.055em}
-.final-date span:first-child{text-align:right}
-.final-date span:last-child{text-align:left;letter-spacing:.16em}
+.final-date{display:flex;justify-content:center;align-items:baseline;gap:clamp(8px,2.6cqw,13px);margin:10px auto;color:#69421d;font:400 clamp(.83rem,3.6cqw,1.15rem)/1.1 var(--serif);letter-spacing:.085em;text-transform:uppercase;white-space:nowrap}
+.final-date strong{font:400 clamp(2.25rem,9cqw,3.3rem)/1 var(--serif);letter-spacing:-.055em}
 .event-details{margin:clamp(9px,2svh,16px) auto 0;color:#634019;font:400 clamp(.78rem,3.5cqw,.975rem)/1.45 var(--serif);letter-spacing:.085em}
 .wedding-hashtag{margin:8px auto 0;color:#69421d;font:600 .8rem/1.2 var(--sans);letter-spacing:.11em}
 .date-sprig{display:block;width:auto;height:clamp(48px,11svh,87px);margin:18px auto 0;animation:monogram-in 1.3s 1.05s both}
